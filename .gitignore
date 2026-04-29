@@ -1,0 +1,6 @@
+# Build artifacts
+*.o
+*.o.tmp
+.depend
+src/stockfish
+.DS_Store
